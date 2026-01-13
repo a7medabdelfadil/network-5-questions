@@ -2,14 +2,13 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial;
 }
 body {
-  margin: 0;
   min-height: 100vh;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
 }
 .card {
   border: 2px solid black;
@@ -19,7 +18,7 @@ body {
 h2 {
   text-align: center;
   font-size: 18px;
-  font-weight: 700;
+  font-weight: bold;
 }
 .line {
   height: 1px;
@@ -31,8 +30,7 @@ h2 {
 }
 label {
   display: block;
-  font-size: 13px;
-  font-weight: 700;
+  font-weight: bold;
   margin-bottom: 6px;
 }
 input,
@@ -40,8 +38,6 @@ select {
   width: 100%;
   padding: 7px 8px;
   border: 1px solid gray;
-  outline: none;
-  font-size: 13px;
 }
 .box {
   border: 1px solid gray;
